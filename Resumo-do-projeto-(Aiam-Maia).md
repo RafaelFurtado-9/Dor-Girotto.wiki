@@ -12,6 +12,10 @@ Já no Cobra na Caixa, o desenvolvimento foi relativamente mais tranquilo. O pri
 
 Esse projeto foi mais simples, mas serviu como aprendizado sobre como manipular funções de aleatoriedade e estruturar um jogo baseado em escolhas rápidas.
 
+Juntar os Códigos
+
+Como eu fiz os códigos em pastas separadas e depois juntei eles (incluindo o código feito pelo outro membro da equipe) eu tive alguns problemas devido ao uso do GOTO, que quebrou um pouco o código algumas vezes não rodando algumas variáveis, não retornando pro menu, etc. Mas após algumas reposições de variáveis e dos pontos de retorno do GOTO, deu tudo certo.
+
 Conclusão
 
 Trabalhar nesses jogos foi uma experiência valiosa para melhorar minhas habilidades em programação e resolver problemas complexos. O Gousmas War me desafiou bastante, principalmente na lógica por trás do combate e da divisão das gosmas, enquanto o Cobra na Caixa me permitiu aprender mais sobre randomização e lógica de eventos aleatórios. Mesmo com algumas dificuldades e frustrações, cada erro foi uma oportunidade de aprendizado, e isso vai me ajudar nos próximos projetos!
